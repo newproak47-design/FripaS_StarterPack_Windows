@@ -1,0 +1,15 @@
+name: fripas_app
+description: Starter Pack Flutter FripaS
+publish_to: 'none'
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
